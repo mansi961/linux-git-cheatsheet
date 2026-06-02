@@ -46,3 +46,10 @@ Flags: -i ignore case, -r search folders
 Changes file permissions.
 Usage: chmod 755 file.txt
 Example: chmod +x script.sh makes it executable
+
+## Git Commands
+
+### git init
+Initilizes a new Git repository.
+Usage: git init
+Creates a hidden .git folder in your directory
