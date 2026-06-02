@@ -64,3 +64,8 @@ Example: git add . stages all files
 Saves staged changes to the repository.
 Usage: git commit -m "your message here"
 Example: git commit -m "Add ls command"
+
+### git branch
+Lists, creates, or deletes branches.
+Usage: git branch
+Example: git branch -d branchname deletes a branch
