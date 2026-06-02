@@ -1,8 +1,4 @@
-# Linux & Git Command Cheat Sheet
-
-## Linux Commands
-
-### ls
-Lists files and directories.
-Usage: ls -la
-Flags: -l long format, -a show hidden files
+### cd
+Change the current directory
+Usage: cd /home/user
+Example: cd .. goes back one folder
