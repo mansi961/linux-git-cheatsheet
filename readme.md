@@ -69,3 +69,9 @@ Example: git commit -m "Add ls command"
 Lists, creates, or deletes branches.
 Usage: git branch
 Example: git branch -d branchname deletes a branch
+
+
+### git merge
+Merges a branch into the current branch.
+Usage: git merge branchname
+Example: git checkout main then git merge cmd-ls
