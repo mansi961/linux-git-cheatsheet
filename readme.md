@@ -20,3 +20,7 @@ Remove files or directories.
 Usage: rm filename.txt
 Flags: -r removes a folder, -f force delete
 
+## cp
+Copies files from one place to another.
+Usage: cp file1.txt file2.txt
+Flags: -r copy a whole folder
