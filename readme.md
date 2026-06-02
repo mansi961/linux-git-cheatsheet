@@ -14,3 +14,9 @@ Example: /Users/mansisangan
 Creates a new directory.
 Usage: mkdir myfolder
 Example: mkdir linux-git-cheatsheet
+
+### rm
+Remove files or directories.
+Usage: rm filename.txt
+Flags: -r removes a folder, -f force delete
+
