@@ -7,4 +7,10 @@ Example: cd .. goes back one folder
 ### pwd
 Prints the current working directory.
 Usage: pwd
-Example: /Users/mansisangani
+Example: /Users/mansisangan
+
+
+### madir
+Creates a new directory.
+Usage: mkdir myfolder
+Example: mkdir linux-git-cheatsheet
