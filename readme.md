@@ -41,3 +41,8 @@ Example: cat file.txt
 Searches for text inside files.
 Usage: grep "hellp" file.txt
 Flags: -i ignore case, -r search folders
+
+### chmod
+Changes file permissions.
+Usage: chmod 755 file.txt
+Example: chmod +x script.sh makes it executable
