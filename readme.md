@@ -59,3 +59,8 @@ Stages files to be committed.
 Usage: git add readme.md
 Example: git add . stages all files
 
+
+### git commit
+Saves staged changes to the repository.
+Usage: git commit -m "your message here"
+Example: git commit -m "Add ls command"
