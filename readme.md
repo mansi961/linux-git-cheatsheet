@@ -31,4 +31,8 @@ Moves or renames a file.
 Usage: mv oldname.txt newname.txt
 Example: mv file.txt /home/user/documents
 
+### cat
+Displays the contents of a file
+Usage: cat readme.md
+Example: cat file.txt
 
