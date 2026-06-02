@@ -53,3 +53,9 @@ Example: chmod +x script.sh makes it executable
 Initilizes a new Git repository.
 Usage: git init
 Creates a hidden .git folder in your directory
+
+### git add
+Stages files to be committed.
+Usage: git add readme.md
+Example: git add . stages all files
+
