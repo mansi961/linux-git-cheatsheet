@@ -36,3 +36,8 @@ Displays the contents of a file
 Usage: cat readme.md
 Example: cat file.txt
 
+
+### grep
+Searches for text inside files.
+Usage: grep "hellp" file.txt
+Flags: -i ignore case, -r search folders
